@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pòster generatiu NAR</title>
+  <link rel="stylesheet" href="estilos.css" />
+  <!-- p5.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.0/lib/p5.min.js"></script>
+</head>
+<body>
+  <header class="container">
+    <h1>PÒSTER GENERATIU</h1>
+    <h2 class="subtitol">HTML + CSS + p5.js</h2>
+  </header>
+
+  <main class="container">
+    <section class="contingut">
+      <p>Aquest és un petit projecte de p5.js: passa el ratolí pel llenç i utilitza el teclat per interactuar</p>
+      <ul>
+        <li><strong>B</strong>: commuta estela</li>
+        <li><strong>M</strong>: commuta mode nocturn</li>
+        <li><strong>S</strong>: desa PNG</li>
+        <li><strong>Roda del ratolí</strong>: canvia diàmetre</li>
+      </ul>
+    </section>
+
+    <!-- Barra de botons (DOM) -->
+    <div id="barra-controles" class="barra">
+      <button id="botonCambiarPaleta">Canvia paleta</button>
+      <button id="botonLimpiar">Neteja</button>
+      <button id="botonGuardar">Desa PNG</button>
+    </div>
+
+    <!-- Contenidor per al llenç de p5 -->
+    <div id="contenedor-p5" class="lienzo"></div>
+  </main>
+
+  <footer class="container peu">
+    <small>Projecte de prova per a GitHub Pages</small>
+  </footer>
+
+  <script src="sketch.js"></script>
+</body>
+</html>
